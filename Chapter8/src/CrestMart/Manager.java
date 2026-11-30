@@ -16,7 +16,7 @@ public class Manager extends Employee {
 	}
 
 
-public double pay(double weeks)
+public double pay(double weeks) 
 {
 	double payEarned;
 	
