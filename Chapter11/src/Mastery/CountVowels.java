@@ -13,7 +13,7 @@ public class CountVowels
        String fileName;
        String lineInFile, lowercaseText;
        char letter;
-       int vowelSum = 0
+       int vowelSum = 0;
        
        Scanner keyboard = new Scanner(System.in);
 
